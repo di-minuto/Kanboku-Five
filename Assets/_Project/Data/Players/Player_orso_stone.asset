@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_orso_stone
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: orso_stone
+  displayName: Orso Stone
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 3
+  heightCm: 202
+  element: 4
+  rarity: 3
+  personality: 5
+  potential: 80
+  baseStats:
+    hp: 106.56828
+    sp: 36
+    speed: 62.799995
+    strength: 90
+    dribble: 44.199997
+    pass: 54.399998
+    shoot: 60.699997
+    defense: 81.799995
+    steal: 50.499996
+    block: 68.2
+    jump: 60.999996
+    stamina: 85.899994
+  growthPerLevel:
+    hp: 6
+    sp: 2
+    speed: 0.8
+    strength: 1.5
+    dribble: 0.6
+    pass: 0.7
+    shoot: 0.9
+    defense: 1.4
+    steal: 0.8
+    block: 1.2
+    jump: 1
+    stamina: 1.2
+  learnset:
+  - technique: {fileID: 11400000, guid: f0a246f7c5315e54e82346aefd817c21, type: 2}
+    level: 1
+  - technique: {fileID: 11400000, guid: cb1ba67bbda6e9a42b8add68f4c6faed, type: 2}
+    level: 1
+  recruitMethod: 0
+  recruitParam: 

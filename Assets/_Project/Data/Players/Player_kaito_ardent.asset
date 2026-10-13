@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_kaito_ardent
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: kaito_ardent
+  displayName: Kaito Ardent
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 0
+  heightCm: 181
+  element: 1
+  rarity: 2
+  personality: 1
+  potential: 70
+  baseStats:
+    hp: 90.895546
+    sp: 50
+    speed: 78.479996
+    strength: 60.16
+    dribble: 78.479996
+    pass: 71.44
+    shoot: 63.239998
+    defense: 63.16
+    steal: 67.28
+    block: 36.64
+    jump: 60.16
+    stamina: 69.44
+  growthPerLevel:
+    hp: 4
+    sp: 3
+    speed: 1.5
+    strength: 0.8
+    dribble: 1.6
+    pass: 1.6
+    shoot: 1
+    defense: 0.8
+    steal: 1.2
+    block: 0.4
+    jump: 0.8
+    stamina: 1
+  learnset:
+  - technique: {fileID: 11400000, guid: 9b6a30d768fd5d842bccf3f3a30ea0d4, type: 2}
+    level: 1
+  - technique: {fileID: 11400000, guid: be7fa5b95e9bef349aa7f217e87f4038, type: 2}
+    level: 5
+  recruitMethod: 0
+  recruitParam: 

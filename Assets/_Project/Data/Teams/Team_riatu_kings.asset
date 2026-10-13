@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa9857287d3a154481631f417809f68, type: 3}
+  m_Name: Team_riatu_kings
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.TeamData
+  id: riatu_kings
+  displayName: Riatu Kings
+  shortName: KNG
+  logo: {fileID: 0}
+  primaryColor: {r: 0.55, g: 0.2, b: 0.65, a: 1}
+  secondaryColor: {r: 1, g: 0.85, b: 0.25, a: 1}
+  description: Los campeones vigentes. Dominan los cuatro elementos.
+  style: 0
+  defaultFormation: 0
+  defaultStrategy: 0
+  roster:
+  - {fileID: 11400000, guid: 1bde149c40136ef41910178cdb4822d1, type: 2}
+  - {fileID: 11400000, guid: 4c727c4e8ff325047ad5215e7238cd5a, type: 2}
+  - {fileID: 11400000, guid: 78e9f21ba2c521c42823c16901f856c8, type: 2}
+  - {fileID: 11400000, guid: f10b5e86176e337479a95a8aafac76dd, type: 2}
+  - {fileID: 11400000, guid: ff3bbd687fc60f14f9dbcfabc9e1e379, type: 2}

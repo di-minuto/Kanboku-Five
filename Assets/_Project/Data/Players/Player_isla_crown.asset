@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_isla_crown
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: isla_crown
+  displayName: Isla Crown
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 1
+  heightCm: 187
+  element: 2
+  rarity: 3
+  personality: 0
+  potential: 80
+  baseStats:
+    hp: 90.60154
+    sp: 45
+    speed: 70.2
+    strength: 60.479996
+    dribble: 66.84
+    pass: 70.6
+    shoot: 80.439995
+    defense: 57.119995
+    steal: 65.36
+    block: 36.159996
+    jump: 65.71999
+    stamina: 73.2
+  growthPerLevel:
+    hp: 4
+    sp: 3
+    speed: 1.3
+    strength: 0.8
+    dribble: 1.2
+    pass: 1
+    shoot: 1.6
+    defense: 0.8
+    steal: 1
+    block: 0.5
+    jump: 1
+    stamina: 1
+  learnset:
+  - technique: {fileID: 11400000, guid: 7743dc120ad0f8e46afd7f94a36ab665, type: 2}
+    level: 1
+  - technique: {fileID: 11400000, guid: 4305208b2e1b61e47afe8dde7a9f4ee7, type: 2}
+    level: 1
+  recruitMethod: 0
+  recruitParam: 

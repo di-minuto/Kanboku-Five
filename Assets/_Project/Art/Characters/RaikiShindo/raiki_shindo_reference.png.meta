@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 4fe8bb24b22a9a144a74c39ff52d51bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1097107359339006125
+    second: raiki_shindo_reference_0
+  - first:
+      213: -5342789533873318370
+    second: raiki_shindo_reference_1
+  - first:
+      213: 3876740876629110419
+    second: raiki_shindo_reference_2
+  - first:
+      213: -2026263901103126050
+    second: raiki_shindo_reference_3
+  - first:
+      213: 3386356457294938793
+    second: raiki_shindo_reference_4
+  - first:
+      213: -4336986177992702693
+    second: raiki_shindo_reference_5
+  - first:
+      213: -8776066709268560778
+    second: raiki_shindo_reference_6
+  - first:
+      213: 3311456865604244217
+    second: raiki_shindo_reference_7
+  - first:
+      213: 7175573430565170200
+    second: raiki_shindo_reference_8
+  - first:
+      213: -3628325163284086035
+    second: raiki_shindo_reference_9
+  - first:
+      213: 568039105380804749
+    second: raiki_shindo_reference_10
+  - first:
+      213: -7385717159713117623
+    second: raiki_shindo_reference_11
+  - first:
+      213: -3969928882433004178
+    second: raiki_shindo_reference_12
+  - first:
+      213: -9142550113055971357
+    second: raiki_shindo_reference_13
+  - first:
+      213: -7550341423150202511
+    second: raiki_shindo_reference_14
+  - first:
+      213: 4493576418978644548
+    second: raiki_shindo_reference_15
+  - first:
+      213: 9160043704953940584
+    second: raiki_shindo_reference_16
+  - first:
+      213: 1520905265945478980
+    second: raiki_shindo_reference_17
+  - first:
+      213: -4269189201686644840
+    second: raiki_shindo_reference_18
+  - first:
+      213: 4184895404989505998
+    second: raiki_shindo_reference_19
+  - first:
+      213: -7219883932586886091
+    second: raiki_shindo_reference_20
+  - first:
+      213: 3854237578188696254
+    second: raiki_shindo_reference_21
+  - first:
+      213: 8031935732227753760
+    second: raiki_shindo_reference_22
+  - first:
+      213: 1453836562221799461
+    second: raiki_shindo_reference_23
+  - first:
+      213: -1945525236567242534
+    second: raiki_shindo_reference_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: raiki_shindo_reference_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 659
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357b12e5baa46c0f0800000000000000
+      internalID: -1097107359339006125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 23
+        width: 422
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e165ecbe9399ad5b0800000000000000
+      internalID: -5342789533873318370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_2
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 17
+        width: 614
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ee6b59943fcc530800000000000000
+      internalID: 3876740876629110419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_3
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 616
+        width: 107
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed90d81b7b341e3e0800000000000000
+      internalID: -2026263901103126050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_4
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 21
+        width: 354
+        height: 685
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a24ae79141cefe20800000000000000
+      internalID: 3386356457294938793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_5
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 632
+        width: 102
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1547f8ac0eefc3c0800000000000000
+      internalID: -4336986177992702693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_6
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 21
+        width: 590
+        height: 675
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6748ae453d5253680800000000000000
+      internalID: -8776066709268560778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_7
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 616
+        width: 90
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f29e537978a4fd20800000000000000
+      internalID: 3311456865604244217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 600
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c619c6402c49360800000000000000
+      internalID: 7175573430565170200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_9
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 632
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de247d8dc7995adc0800000000000000
+      internalID: -3628325163284086035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_10
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 628
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88e0c68e8412e700800000000000000
+      internalID: 568039105380804749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_11
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 618
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94aeacbdf59a08990800000000000000
+      internalID: -7385717159713117623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_12
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 618
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d640b07baf7e8c0800000000000000
+      internalID: -3969928882433004178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_13
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 597
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7671a8c132f1180800000000000000
+      internalID: -9142550113055971357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_14
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 612
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1710734aa7cc73790800000000000000
+      internalID: -7550341423150202511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_15
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 606
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4424b40f1f36c5e30800000000000000
+      internalID: 4493576418978644548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_16
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 604
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a25d8b7330f1f70800000000000000
+      internalID: 9160043704953940584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_17
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 594
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44783b108475b1510800000000000000
+      internalID: 1520905265945478980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_18
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 592
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897b88a4a0bc0c4c0800000000000000
+      internalID: -4269189201686644840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_19
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 592
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec16094c23cb31a30800000000000000
+      internalID: 4184895404989505998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_20
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 595
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cbb9ed0d1ddcb90800000000000000
+      internalID: -7219883932586886091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_21
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 600
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba26ef18a00d7530800000000000000
+      internalID: 3854237578188696254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_22
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 580
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027c3325efa277f60800000000000000
+      internalID: 8031935732227753760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_23
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 580
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52894bc86a01d2410800000000000000
+      internalID: 1453836562221799461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raiki_shindo_reference_24
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 555
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad80adcea1b1005e0800000000000000
+      internalID: -1945525236567242534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      raiki_shindo_reference_0: -1097107359339006125
+      raiki_shindo_reference_1: -5342789533873318370
+      raiki_shindo_reference_10: 568039105380804749
+      raiki_shindo_reference_11: -7385717159713117623
+      raiki_shindo_reference_12: -3969928882433004178
+      raiki_shindo_reference_13: -9142550113055971357
+      raiki_shindo_reference_14: -7550341423150202511
+      raiki_shindo_reference_15: 4493576418978644548
+      raiki_shindo_reference_16: 9160043704953940584
+      raiki_shindo_reference_17: 1520905265945478980
+      raiki_shindo_reference_18: -4269189201686644840
+      raiki_shindo_reference_19: 4184895404989505998
+      raiki_shindo_reference_2: 3876740876629110419
+      raiki_shindo_reference_20: -7219883932586886091
+      raiki_shindo_reference_21: 3854237578188696254
+      raiki_shindo_reference_22: 8031935732227753760
+      raiki_shindo_reference_23: 1453836562221799461
+      raiki_shindo_reference_24: -1945525236567242534
+      raiki_shindo_reference_3: -2026263901103126050
+      raiki_shindo_reference_4: 3386356457294938793
+      raiki_shindo_reference_5: -4336986177992702693
+      raiki_shindo_reference_6: -8776066709268560778
+      raiki_shindo_reference_7: 3311456865604244217
+      raiki_shindo_reference_8: 7175573430565170200
+      raiki_shindo_reference_9: -3628325163284086035
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa9857287d3a154481631f417809f68, type: 3}
+  m_Name: Team_aurora_high
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.TeamData
+  id: aurora_high
+  displayName: Aurora High
+  shortName: AUR
+  logo: {fileID: 0}
+  primaryColor: {r: 0.98, g: 0.62, b: 0.15, a: 1}
+  secondaryColor: {r: 0.1, g: 0.1, b: 0.2, a: 1}
+  description: "Instituto en horas bajas. El club est\xE1 a punto de desaparecer."
+  style: 0
+  defaultFormation: 0
+  defaultStrategy: 0
+  roster:
+  - {fileID: 11400000, guid: 89d96680fb6f461983477b4d8c0b140e, type: 2}
+  - {fileID: 11400000, guid: 1486e930f03f48d587ffcc3cd31bceb6, type: 2}
+  - {fileID: 11400000, guid: e352596276440d2448ec7760037fbb90, type: 2}
+  - {fileID: 11400000, guid: f140ee60ecb70934c9883709e9aef995, type: 2}
+  - {fileID: 11400000, guid: 1ec956457a6811d42b45b9b1574f5184, type: 2}
+  - {fileID: 11400000, guid: e8dfca116fe814342921dd508dbd6c5c, type: 2}

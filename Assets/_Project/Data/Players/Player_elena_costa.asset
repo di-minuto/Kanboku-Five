@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_elena_costa
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: elena_costa
+  displayName: Elena Costa
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: "Quiero jugar contra los mejores. Derrota a Ember Academy y ser\xE9 tu alero."
+  position: 2
+  heightCm: 189
+  element: 1
+  rarity: 2
+  personality: 1
+  potential: 70
+  baseStats:
+    hp: 96.955246
+    sp: 40
+    speed: 67.28
+    strength: 71.36
+    dribble: 61.16
+    pass: 54.12
+    shoot: 69.28
+    defense: 61.28
+    steal: 57.079998
+    block: 51
+    jump: 63.239998
+    stamina: 75.479996
+  growthPerLevel:
+    hp: 5
+    sp: 2
+    speed: 1
+    strength: 1.1
+    dribble: 1
+    pass: 1
+    shoot: 1.2
+    defense: 1.1
+    steal: 0.9
+    block: 0.8
+    jump: 1.1
+    stamina: 1.1
+  learnset:
+  - technique: {fileID: 11400000, guid: 9b6a30d768fd5d842bccf3f3a30ea0d4, type: 2}
+    level: 4
+  recruitMethod: 5
+  recruitParam: ember_academy

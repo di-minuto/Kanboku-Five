@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_damian_rey
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: damian_rey
+  displayName: "Dami\xE1n Rey"
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 0
+  heightCm: 184
+  element: 1
+  rarity: 4
+  personality: 4
+  potential: 90
+  baseStats:
+    hp: 93.53074
+    sp: 50
+    speed: 83.920006
+    strength: 64.64
+    dribble: 79.920006
+    pass: 76.76
+    shoot: 71.96
+    defense: 66.64
+    steal: 65.12
+    block: 31.560001
+    jump: 63.640003
+    stamina: 74.76
+  growthPerLevel:
+    hp: 4
+    sp: 3
+    speed: 1.5
+    strength: 0.8
+    dribble: 1.6
+    pass: 1.6
+    shoot: 1
+    defense: 0.8
+    steal: 1.2
+    block: 0.4
+    jump: 0.8
+    stamina: 1
+  learnset:
+  - technique: {fileID: 11400000, guid: be7fa5b95e9bef349aa7f217e87f4038, type: 2}
+    level: 1
+  - technique: {fileID: 11400000, guid: 9b6a30d768fd5d842bccf3f3a30ea0d4, type: 2}
+    level: 1
+  - technique: {fileID: 11400000, guid: 827efd0952ba6c04baaf4d9c2606a776, type: 2}
+    level: 1
+  recruitMethod: 0
+  recruitParam: 

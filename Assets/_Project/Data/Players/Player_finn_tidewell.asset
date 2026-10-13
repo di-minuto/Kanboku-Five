@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_finn_tidewell
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: finn_tidewell
+  displayName: Finn Tidewell
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 2
+  heightCm: 191
+  element: 2
+  rarity: 0
+  personality: 0
+  potential: 50
+  baseStats:
+    hp: 96
+    sp: 40
+    speed: 63
+    strength: 66
+    dribble: 56
+    pass: 56
+    shoot: 67
+    defense: 64
+    steal: 62
+    block: 54
+    jump: 64
+    stamina: 78
+  growthPerLevel:
+    hp: 5
+    sp: 2
+    speed: 1
+    strength: 1.1
+    dribble: 1
+    pass: 1
+    shoot: 1.2
+    defense: 1.1
+    steal: 0.9
+    block: 0.8
+    jump: 1.1
+    stamina: 1.1
+  learnset:
+  - technique: {fileID: 11400000, guid: 6b95a96ff6dff1a4894487a168a23b45, type: 2}
+    level: 3
+  recruitMethod: 0
+  recruitParam: 

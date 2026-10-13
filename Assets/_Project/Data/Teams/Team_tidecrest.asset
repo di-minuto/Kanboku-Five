@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa9857287d3a154481631f417809f68, type: 3}
+  m_Name: Team_tidecrest
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.TeamData
+  id: tidecrest
+  displayName: Tidecrest Institute
+  shortName: TDC
+  logo: {fileID: 0}
+  primaryColor: {r: 0.1, g: 0.55, b: 0.7, a: 1}
+  secondaryColor: {r: 0.9, g: 0.97, b: 1, a: 1}
+  description: Pases fluidos y defensa que se adapta. El equipo del Agua.
+  style: 5
+  defaultFormation: 1
+  defaultStrategy: 0
+  roster:
+  - {fileID: 11400000, guid: fc047152ddbe5ea4d8401e2dcec10355, type: 2}
+  - {fileID: 11400000, guid: 37672b74f2e5c894894b4807f4f7224f, type: 2}
+  - {fileID: 11400000, guid: 5b3234d7bf28bc64d8d8b99466063705, type: 2}
+  - {fileID: 11400000, guid: 7d566acf3433b8245950ef8653e8a3dd, type: 2}
+  - {fileID: 11400000, guid: e56ece81f624de7459222fc7d8dda546, type: 2}

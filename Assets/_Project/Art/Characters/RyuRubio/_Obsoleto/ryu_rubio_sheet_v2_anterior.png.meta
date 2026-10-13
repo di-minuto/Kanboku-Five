@@ -1,0 +1,4344 @@
+fileFormatVersion: 2
+guid: 359f5d79339996449b1623cb4d583724
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2672111764706759256
+    second: ryu_rubio_sheet_v2_anterior_0
+  - first:
+      213: 4263999591011191057
+    second: ryu_rubio_sheet_v2_anterior_1
+  - first:
+      213: -1438040188267114139
+    second: ryu_rubio_sheet_v2_anterior_2
+  - first:
+      213: -3697337073475637579
+    second: ryu_rubio_sheet_v2_anterior_3
+  - first:
+      213: -5681933487221996463
+    second: ryu_rubio_sheet_v2_anterior_4
+  - first:
+      213: 118736966318830070
+    second: ryu_rubio_sheet_v2_anterior_5
+  - first:
+      213: -6234769204698953599
+    second: ryu_rubio_sheet_v2_anterior_6
+  - first:
+      213: -5460325331263151861
+    second: ryu_rubio_sheet_v2_anterior_7
+  - first:
+      213: -8023633777736589908
+    second: ryu_rubio_sheet_v2_anterior_8
+  - first:
+      213: 5755253079425792381
+    second: ryu_rubio_sheet_v2_anterior_9
+  - first:
+      213: 3025759013716765208
+    second: ryu_rubio_sheet_v2_anterior_10
+  - first:
+      213: 3647528475804512590
+    second: ryu_rubio_sheet_v2_anterior_11
+  - first:
+      213: -2075173703230027479
+    second: ryu_rubio_sheet_v2_anterior_12
+  - first:
+      213: -7179559403970141415
+    second: ryu_rubio_sheet_v2_anterior_13
+  - first:
+      213: -2165429031447295117
+    second: ryu_rubio_sheet_v2_anterior_14
+  - first:
+      213: 856984388650389916
+    second: ryu_rubio_sheet_v2_anterior_15
+  - first:
+      213: -7637979365482463780
+    second: ryu_rubio_sheet_v2_anterior_16
+  - first:
+      213: -343921835515837119
+    second: ryu_rubio_sheet_v2_anterior_17
+  - first:
+      213: -7747714098174542406
+    second: ryu_rubio_sheet_v2_anterior_18
+  - first:
+      213: -7077128644434637548
+    second: ryu_rubio_sheet_v2_anterior_19
+  - first:
+      213: -835288458381948038
+    second: ryu_rubio_sheet_v2_anterior_20
+  - first:
+      213: 2140275603347913281
+    second: ryu_rubio_sheet_v2_anterior_21
+  - first:
+      213: 6514806648332587682
+    second: ryu_rubio_sheet_v2_anterior_22
+  - first:
+      213: -6243697721633797736
+    second: ryu_rubio_sheet_v2_anterior_23
+  - first:
+      213: 4689585595796413577
+    second: ryu_rubio_sheet_v2_anterior_24
+  - first:
+      213: -2835554005590267631
+    second: ryu_rubio_sheet_v2_anterior_25
+  - first:
+      213: 1149926374285861197
+    second: ryu_rubio_sheet_v2_anterior_26
+  - first:
+      213: -6243039163607283133
+    second: ryu_rubio_sheet_v2_anterior_27
+  - first:
+      213: -4027266784496689299
+    second: ryu_rubio_sheet_v2_anterior_28
+  - first:
+      213: -6350624290390447686
+    second: ryu_rubio_sheet_v2_anterior_29
+  - first:
+      213: -261205078198718311
+    second: ryu_rubio_sheet_v2_anterior_30
+  - first:
+      213: 4120055005947978170
+    second: ryu_rubio_sheet_v2_anterior_31
+  - first:
+      213: -7384552928704002348
+    second: ryu_rubio_sheet_v2_anterior_32
+  - first:
+      213: -7233654899808384323
+    second: ryu_rubio_sheet_v2_anterior_33
+  - first:
+      213: -9169561180859444709
+    second: ryu_rubio_sheet_v2_anterior_34
+  - first:
+      213: 2202453812557222483
+    second: ryu_rubio_sheet_v2_anterior_35
+  - first:
+      213: -9208358701247455856
+    second: ryu_rubio_sheet_v2_anterior_36
+  - first:
+      213: -6530701950120604226
+    second: ryu_rubio_sheet_v2_anterior_37
+  - first:
+      213: 8721494136717997311
+    second: ryu_rubio_sheet_v2_anterior_38
+  - first:
+      213: -5341879898949692900
+    second: ryu_rubio_sheet_v2_anterior_39
+  - first:
+      213: -3321197486472097390
+    second: ryu_rubio_sheet_v2_anterior_40
+  - first:
+      213: -8260392007099320088
+    second: ryu_rubio_sheet_v2_anterior_41
+  - first:
+      213: 6674735208308472996
+    second: ryu_rubio_sheet_v2_anterior_42
+  - first:
+      213: -1091655273586145387
+    second: ryu_rubio_sheet_v2_anterior_43
+  - first:
+      213: -534899204994930382
+    second: ryu_rubio_sheet_v2_anterior_44
+  - first:
+      213: -717885733030260161
+    second: ryu_rubio_sheet_v2_anterior_45
+  - first:
+      213: -4090932913974079262
+    second: ryu_rubio_sheet_v2_anterior_46
+  - first:
+      213: 8202150276655324715
+    second: ryu_rubio_sheet_v2_anterior_47
+  - first:
+      213: -1976629929676069593
+    second: ryu_rubio_sheet_v2_anterior_48
+  - first:
+      213: -5317317793887158683
+    second: ryu_rubio_sheet_v2_anterior_49
+  - first:
+      213: 4994292245520569645
+    second: ryu_rubio_sheet_v2_anterior_50
+  - first:
+      213: -5467198173939849013
+    second: ryu_rubio_sheet_v2_anterior_51
+  - first:
+      213: 6420765822985538210
+    second: ryu_rubio_sheet_v2_anterior_52
+  - first:
+      213: -3045806487164242355
+    second: ryu_rubio_sheet_v2_anterior_53
+  - first:
+      213: -7353956145475710440
+    second: ryu_rubio_sheet_v2_anterior_54
+  - first:
+      213: 5855636952386607658
+    second: ryu_rubio_sheet_v2_anterior_55
+  - first:
+      213: 7964356796017297594
+    second: ryu_rubio_sheet_v2_anterior_56
+  - first:
+      213: -1074315299794106323
+    second: ryu_rubio_sheet_v2_anterior_57
+  - first:
+      213: 6025345850583317466
+    second: ryu_rubio_sheet_v2_anterior_58
+  - first:
+      213: -1231176537523926233
+    second: ryu_rubio_sheet_v2_anterior_59
+  - first:
+      213: -475317188836764075
+    second: ryu_rubio_sheet_v2_anterior_60
+  - first:
+      213: -3987324621348680045
+    second: ryu_rubio_sheet_v2_anterior_61
+  - first:
+      213: -8817879320783578816
+    second: ryu_rubio_sheet_v2_anterior_62
+  - first:
+      213: -1396269799819283475
+    second: ryu_rubio_sheet_v2_anterior_63
+  - first:
+      213: 4245747527077081659
+    second: ryu_rubio_sheet_v2_anterior_64
+  - first:
+      213: 2245722544365777964
+    second: ryu_rubio_sheet_v2_anterior_65
+  - first:
+      213: -3426953249305652486
+    second: ryu_rubio_sheet_v2_anterior_66
+  - first:
+      213: 2720943967132696883
+    second: ryu_rubio_sheet_v2_anterior_67
+  - first:
+      213: -5237630623370741997
+    second: ryu_rubio_sheet_v2_anterior_68
+  - first:
+      213: -8896806553661435296
+    second: ryu_rubio_sheet_v2_anterior_69
+  - first:
+      213: -3774159534722785061
+    second: ryu_rubio_sheet_v2_anterior_70
+  - first:
+      213: 6465315025881057482
+    second: ryu_rubio_sheet_v2_anterior_71
+  - first:
+      213: -7717558423192397641
+    second: ryu_rubio_sheet_v2_anterior_72
+  - first:
+      213: 3659990049794526804
+    second: ryu_rubio_sheet_v2_anterior_73
+  - first:
+      213: 6311172259661249771
+    second: ryu_rubio_sheet_v2_anterior_74
+  - first:
+      213: -6757509092540976522
+    second: ryu_rubio_sheet_v2_anterior_75
+  - first:
+      213: 6612881114884638655
+    second: ryu_rubio_sheet_v2_anterior_76
+  - first:
+      213: 1193850300321667678
+    second: ryu_rubio_sheet_v2_anterior_77
+  - first:
+      213: 82636473815334173
+    second: ryu_rubio_sheet_v2_anterior_78
+  - first:
+      213: -9188330870837239132
+    second: ryu_rubio_sheet_v2_anterior_79
+  - first:
+      213: 730018170592002622
+    second: ryu_rubio_sheet_v2_anterior_80
+  - first:
+      213: 5455240135376424922
+    second: ryu_rubio_sheet_v2_anterior_81
+  - first:
+      213: 1678993024360862183
+    second: ryu_rubio_sheet_v2_anterior_82
+  - first:
+      213: -8539301594955360253
+    second: ryu_rubio_sheet_v2_anterior_83
+  - first:
+      213: -1297011709811310875
+    second: ryu_rubio_sheet_v2_anterior_84
+  - first:
+      213: 5069999694229295110
+    second: ryu_rubio_sheet_v2_anterior_85
+  - first:
+      213: -2196767164861286700
+    second: ryu_rubio_sheet_v2_anterior_86
+  - first:
+      213: -700039344071787011
+    second: ryu_rubio_sheet_v2_anterior_87
+  - first:
+      213: 437369161152817080
+    second: ryu_rubio_sheet_v2_anterior_88
+  - first:
+      213: 4303953123350903848
+    second: ryu_rubio_sheet_v2_anterior_89
+  - first:
+      213: 5162067867824003852
+    second: ryu_rubio_sheet_v2_anterior_90
+  - first:
+      213: -5261982670362393366
+    second: ryu_rubio_sheet_v2_anterior_91
+  - first:
+      213: -2026195276661804429
+    second: ryu_rubio_sheet_v2_anterior_92
+  - first:
+      213: -2563299715419342088
+    second: ryu_rubio_sheet_v2_anterior_93
+  - first:
+      213: -5850920466222920837
+    second: ryu_rubio_sheet_v2_anterior_94
+  - first:
+      213: 1120260149980171717
+    second: ryu_rubio_sheet_v2_anterior_95
+  - first:
+      213: 3047256500551912621
+    second: ryu_rubio_sheet_v2_anterior_96
+  - first:
+      213: -7617052904901063128
+    second: ryu_rubio_sheet_v2_anterior_97
+  - first:
+      213: -3384557321904727571
+    second: ryu_rubio_sheet_v2_anterior_98
+  - first:
+      213: -3339903653129319032
+    second: ryu_rubio_sheet_v2_anterior_99
+  - first:
+      213: 2561224070524025805
+    second: ryu_rubio_sheet_v2_anterior_100
+  - first:
+      213: 8046147989280354347
+    second: ryu_rubio_sheet_v2_anterior_101
+  - first:
+      213: 2107570946276451925
+    second: ryu_rubio_sheet_v2_anterior_102
+  - first:
+      213: 660169073416089080
+    second: ryu_rubio_sheet_v2_anterior_103
+  - first:
+      213: -4284868901790283068
+    second: ryu_rubio_sheet_v2_anterior_104
+  - first:
+      213: 7969117112179638665
+    second: ryu_rubio_sheet_v2_anterior_105
+  - first:
+      213: 4561587010947652385
+    second: ryu_rubio_sheet_v2_anterior_106
+  - first:
+      213: -2624428433062896687
+    second: ryu_rubio_sheet_v2_anterior_107
+  - first:
+      213: 150490137142726057
+    second: ryu_rubio_sheet_v2_anterior_108
+  - first:
+      213: -2717635516191599367
+    second: ryu_rubio_sheet_v2_anterior_109
+  - first:
+      213: 4902498260719050185
+    second: ryu_rubio_sheet_v2_anterior_110
+  - first:
+      213: 2442622464269358756
+    second: ryu_rubio_sheet_v2_anterior_111
+  - first:
+      213: 6264473746418423740
+    second: ryu_rubio_sheet_v2_anterior_112
+  - first:
+      213: 5803821789789358151
+    second: ryu_rubio_sheet_v2_anterior_113
+  - first:
+      213: 1273832578949896888
+    second: ryu_rubio_sheet_v2_anterior_114
+  - first:
+      213: 7735765114466110859
+    second: ryu_rubio_sheet_v2_anterior_115
+  - first:
+      213: 2192153981954532359
+    second: ryu_rubio_sheet_v2_anterior_116
+  - first:
+      213: 8304372853912488534
+    second: ryu_rubio_sheet_v2_anterior_117
+  - first:
+      213: -2670853500794426189
+    second: ryu_rubio_sheet_v2_anterior_118
+  - first:
+      213: -14759537445173272
+    second: ryu_rubio_sheet_v2_anterior_119
+  - first:
+      213: -6573185270831089035
+    second: ryu_rubio_sheet_v2_anterior_120
+  - first:
+      213: -2388028424648091697
+    second: ryu_rubio_sheet_v2_anterior_121
+  - first:
+      213: -5229113812671978461
+    second: ryu_rubio_sheet_v2_anterior_122
+  - first:
+      213: 1000287676336458712
+    second: ryu_rubio_sheet_v2_anterior_123
+  - first:
+      213: 500036417657450949
+    second: ryu_rubio_sheet_v2_anterior_124
+  - first:
+      213: 3912285827343403420
+    second: ryu_rubio_sheet_v2_anterior_125
+  - first:
+      213: -3589164158736896691
+    second: ryu_rubio_sheet_v2_anterior_126
+  - first:
+      213: -3285038904054165641
+    second: ryu_rubio_sheet_v2_anterior_127
+  - first:
+      213: -4875796329849758518
+    second: ryu_rubio_sheet_v2_anterior_128
+  - first:
+      213: 2733202904793788426
+    second: ryu_rubio_sheet_v2_anterior_129
+  - first:
+      213: 2007073174696670887
+    second: ryu_rubio_sheet_v2_anterior_130
+  - first:
+      213: -3398386104050871229
+    second: ryu_rubio_sheet_v2_anterior_131
+  - first:
+      213: -6327020924750507312
+    second: ryu_rubio_sheet_v2_anterior_132
+  - first:
+      213: 7334194356360182093
+    second: ryu_rubio_sheet_v2_anterior_133
+  - first:
+      213: 6410443976271115958
+    second: ryu_rubio_sheet_v2_anterior_134
+  - first:
+      213: 3663314828574304322
+    second: ryu_rubio_sheet_v2_anterior_135
+  - first:
+      213: 6538775838541703456
+    second: ryu_rubio_sheet_v2_anterior_136
+  - first:
+      213: -1095398931442090308
+    second: ryu_rubio_sheet_v2_anterior_137
+  - first:
+      213: 5872401571100763131
+    second: ryu_rubio_sheet_v2_anterior_138
+  - first:
+      213: -7356384829669009508
+    second: ryu_rubio_sheet_v2_anterior_139
+  - first:
+      213: 520293228565799019
+    second: ryu_rubio_sheet_v2_anterior_140
+  - first:
+      213: -1213185893016778373
+    second: ryu_rubio_sheet_v2_anterior_141
+  - first:
+      213: -2784297169825413043
+    second: ryu_rubio_sheet_v2_anterior_142
+  - first:
+      213: -4454041435505361125
+    second: ryu_rubio_sheet_v2_anterior_143
+  - first:
+      213: 5326032983979297404
+    second: ryu_rubio_sheet_v2_anterior_144
+  - first:
+      213: 4090068065747953588
+    second: ryu_rubio_sheet_v2_anterior_145
+  - first:
+      213: 6207556522370147233
+    second: ryu_rubio_sheet_v2_anterior_146
+  - first:
+      213: -6082175857666673331
+    second: ryu_rubio_sheet_v2_anterior_147
+  - first:
+      213: -5890248331680956810
+    second: ryu_rubio_sheet_v2_anterior_148
+  - first:
+      213: 7746213177279918319
+    second: ryu_rubio_sheet_v2_anterior_149
+  - first:
+      213: -5456177419363478906
+    second: ryu_rubio_sheet_v2_anterior_150
+  - first:
+      213: 2731823327111753393
+    second: ryu_rubio_sheet_v2_anterior_151
+  - first:
+      213: 5402689842334608594
+    second: ryu_rubio_sheet_v2_anterior_152
+  - first:
+      213: 4210189801532493452
+    second: ryu_rubio_sheet_v2_anterior_153
+  - first:
+      213: 92296390838657063
+    second: ryu_rubio_sheet_v2_anterior_154
+  - first:
+      213: 1696687793514654043
+    second: ryu_rubio_sheet_v2_anterior_155
+  - first:
+      213: 2282795051261650945
+    second: ryu_rubio_sheet_v2_anterior_156
+  - first:
+      213: -704277042110391921
+    second: ryu_rubio_sheet_v2_anterior_157
+  - first:
+      213: -1588406646184694452
+    second: ryu_rubio_sheet_v2_anterior_158
+  - first:
+      213: -3327402698035953792
+    second: ryu_rubio_sheet_v2_anterior_159
+  - first:
+      213: 6068151873521079765
+    second: ryu_rubio_sheet_v2_anterior_160
+  - first:
+      213: 6028629418779198933
+    second: ryu_rubio_sheet_v2_anterior_161
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2101
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ade288e180caead0800000000000000
+      internalID: -2672111764706759256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2101
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11902a05905cc2b30800000000000000
+      internalID: 4263999591011191057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_2
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2101
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5615a9d511e0b0ce0800000000000000
+      internalID: -1438040188267114139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_3
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 2101
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be2a90658b60bcc0800000000000000
+      internalID: -3697337073475637579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 2041
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1548cb8f897b521b0800000000000000
+      internalID: -5681933487221996463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_5
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2041
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1342b44a6d5a100800000000000000
+      internalID: 118736966318830070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2041
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188cf590176a979a0800000000000000
+      internalID: -6234769204698953599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_7
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 2041
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b012eff8a070934b0800000000000000
+      internalID: -5460325331263151861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1981
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad5f26179356a090800000000000000
+      internalID: -8023633777736589908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_9
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1981
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79b5afde24cedf40800000000000000
+      internalID: 5755253079425792381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_10
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1981
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a2684bac7adf920800000000000000
+      internalID: 3025759013716765208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_11
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1981
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e413374c2df9e9230800000000000000
+      internalID: 3647528475804512590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1921
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9290ebbf2808333e0800000000000000
+      internalID: -2075173703230027479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_13
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1921
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9136b82d2c41d5c90800000000000000
+      internalID: -7179559403970141415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1922
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b0442d4c9d2f1e0800000000000000
+      internalID: -2165429031447295117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_15
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1921
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91df8fc2ce94eb00800000000000000
+      internalID: 856984388650389916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1921
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd77ae1c32700690800000000000000
+      internalID: -7637979365482463780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_17
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1922
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145049ba9e42a3bf0800000000000000
+      internalID: -343921835515837119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1861
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd350da3179a7490800000000000000
+      internalID: -7747714098174542406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_19
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1861
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d4bbe7efcf8cd90800000000000000
+      internalID: -7077128644434637548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1862
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b092992957864f0800000000000000
+      internalID: -835288458381948038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_21
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1861
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14abcf25259c3bd10800000000000000
+      internalID: 2140275603347913281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_22
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1861
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a29736312e396a50800000000000000
+      internalID: 6514806648332587682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_23
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1862
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8990a11b00ee959a0800000000000000
+      internalID: -6243697721633797736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1801
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cdb3db041c41140800000000000000
+      internalID: 4689585595796413577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_25
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1801
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1192b53c7a616a8d0800000000000000
+      internalID: -2835554005590267631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_26
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1801
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d416921e1fb55ff00800000000000000
+      internalID: 1149926374285861197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_27
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1801
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a065e25f44c59a0800000000000000
+      internalID: -6243039163607283133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_28
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1801
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f585662364c18c0800000000000000
+      internalID: -4027266784496689299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_29
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1801
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab96f4ddadc0ed7a0800000000000000
+      internalID: -6350624290390447686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_30
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1741
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990ff648d53006cf0800000000000000
+      internalID: -261205078198718311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_31
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1741
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1699ce2306d2930800000000000000
+      internalID: 4120055005947978170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_32
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1741
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d607838c3cc48990800000000000000
+      internalID: -7384552928704002348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_33
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1741
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba4825b135ec9b90800000000000000
+      internalID: -7233654899808384323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_34
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1741
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1259ac30bc2fb080800000000000000
+      internalID: -9169561180859444709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_35
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1741
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3529dabc210b09e10800000000000000
+      internalID: 2202453812557222483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_36
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1681
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d94c79c86553080800000000000000
+      internalID: -9208358701247455856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_37
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1681
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd4c117d294e55a0800000000000000
+      internalID: -6530701950120604226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_38
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1681
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff47ab975b8f80970800000000000000
+      internalID: 8721494136717997311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_39
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1681
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12dd4ec884ddd5b0800000000000000
+      internalID: -5341879898949692900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_40
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1681
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29119e58b7cb8e1d0800000000000000
+      internalID: -3321197486472097390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_41
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1681
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e87e572c313d5d80800000000000000
+      internalID: -8260392007099320088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_42
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1621
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acf405ce4c61ac50800000000000000
+      internalID: 6674735208308472996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_43
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1621
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59747b00059a9d0f0800000000000000
+      internalID: -1091655273586145387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_44
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1621
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23963afc108a398f0800000000000000
+      internalID: -534899204994930382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_45
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1621
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f321965babe8906f0800000000000000
+      internalID: -717885733030260161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_46
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1621
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e01f9e70361a37c0800000000000000
+      internalID: -4090932913974079262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_47
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1621
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e99624834e3d170800000000000000
+      internalID: 8202150276655324715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1561
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725a0453d899194e0800000000000000
+      internalID: -1976629929676069593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_49
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1561
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56efd7983a71536b0800000000000000
+      internalID: -5317317793887158683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_50
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1561
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25ddbe165a4f4540800000000000000
+      internalID: 4994292245520569645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_51
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1561
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8a6ad2a3c9024b0800000000000000
+      internalID: -5467198173939849013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_52
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1501
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa85015f742b1950800000000000000
+      internalID: 6420765822985538210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_53
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1501
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46bef5232f1bb5d0800000000000000
+      internalID: -3045806487164242355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_54
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1501
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8129e1f39df71f990800000000000000
+      internalID: -7353956145475710440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_55
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1501
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a97a0a8c6634150800000000000000
+      internalID: 5855636952386607658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_56
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1441
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8441b1f44178e60800000000000000
+      internalID: 7964356796017297594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_57
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1441
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2841034de34711f0800000000000000
+      internalID: -1074315299794106323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_58
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1441
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb74e0a0245e9350800000000000000
+      internalID: 6025345850583317466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_59
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1441
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b4711567bf9eee0800000000000000
+      internalID: -1231176537523926233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1381
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5565fbbf8855769f0800000000000000
+      internalID: -475317188836764075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_61
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1381
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ec754f16d2aa8c0800000000000000
+      internalID: -3987324621348680045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_62
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1381
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0499e641a7990a580800000000000000
+      internalID: -8817879320783578816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_63
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1381
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de37a2bc3047f9ce0800000000000000
+      internalID: -1396269799819283475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_64
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1381
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b323c6581ecebea30800000000000000
+      internalID: 4245747527077081659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_65
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1321
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24320971c86a2f10800000000000000
+      internalID: 2245722544365777964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_66
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1321
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af214413d240170d0800000000000000
+      internalID: -3426953249305652486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_67
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1321
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331cfa63f1cb2c520800000000000000
+      internalID: 2720943967132696883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_68
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1321
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317774db2b23057b0800000000000000
+      internalID: -5237630623370741997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_69
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1321
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06294a5a391388480800000000000000
+      internalID: -8896806553661435296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_70
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1261
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0e13746ed7f9bc0800000000000000
+      internalID: -3774159534722785061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_71
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1261
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8c2a6e2c969b950800000000000000
+      internalID: 6465315025881057482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_72
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1261
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b81b44e089b5e490800000000000000
+      internalID: -7717558423192397641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_73
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1261
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e877f0f85eac230800000000000000
+      internalID: 3659990049794526804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_74
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1261
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec786d6bb9c59750800000000000000
+      internalID: 6311172259661249771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_75
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1201
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6727f9c78418832a0800000000000000
+      internalID: -6757509092540976522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_76
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1201
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb78692665ca5cb50800000000000000
+      internalID: 6612881114884638655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_77
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1201
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a9aa9d588619010800000000000000
+      internalID: 1193850300321667678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_78
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1201
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1df0436f65952100800000000000000
+      internalID: 82636473815334173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_79
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1201
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2adfc31cd7c7080800000000000000
+      internalID: -9188330870837239132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_80
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1141
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3287b988ab812a00800000000000000
+      internalID: 730018170592002622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_81
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1141
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfc0910008e4bb40800000000000000
+      internalID: 5455240135376424922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_82
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1141
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1536d824bfc4710800000000000000
+      internalID: 1678993024360862183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_83
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1141
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30852ca417e4e7980800000000000000
+      internalID: -8539301594955360253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_84
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1141
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eebc27c8b6100ee0800000000000000
+      internalID: -1297011709811310875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_85
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1081
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60050e12cd14c5640800000000000000
+      internalID: 5069999694229295110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_86
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1081
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6733c07e38381e0800000000000000
+      internalID: -2196767164861286700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_87
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1081
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdbdcfece5f846f0800000000000000
+      internalID: -700039344071787011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_88
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1081
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7693e4fe8d11600800000000000000
+      internalID: 437369161152817080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_89
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1081
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c7347ff86babb30800000000000000
+      internalID: 4303953123350903848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_90
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1021
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b9b10406953a740800000000000000
+      internalID: 5162067867824003852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_91
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1021
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4c9c6f3aea9f6b0800000000000000
+      internalID: -5261982670362393366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_92
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1021
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372bff0912281e3e0800000000000000
+      internalID: -2026195276661804429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_93
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1021
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faf1916d745d6cd0800000000000000
+      internalID: -2563299715419342088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_94
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 961
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b48b1e5da5dcea0800000000000000
+      internalID: -5850920466222920837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_95
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 961
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd0897cba6fb8f00800000000000000
+      internalID: 1120260149980171717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_96
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 961
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac85e664a70a4a20800000000000000
+      internalID: 3047256500551912621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_97
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 961
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ec3086dbaca4690800000000000000
+      internalID: -7617052904901063128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_98
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 901
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9dbe14c03a701d0800000000000000
+      internalID: -3384557321904727571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_99
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 901
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d8233b25746a1d0800000000000000
+      internalID: -3339903653129319032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_100
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 901
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbb3c1e8bb4b8320800000000000000
+      internalID: 2561224070524025805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_101
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 901
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20774747f8a9af60800000000000000
+      internalID: 8046147989280354347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_102
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 841
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556edb7fb989f3d10800000000000000
+      internalID: 2107570946276451925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_103
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 841
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd2aa84644692900800000000000000
+      internalID: 660169073416089080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_104
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 841
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca0caf9f661984c0800000000000000
+      internalID: -4284868901790283068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_105
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 841
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98144f49acdf79e60800000000000000
+      internalID: 7969117112179638665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_106
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 781
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b1297d7330e4f30800000000000000
+      internalID: 4561587010947652385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_107
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 781
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbd9d4be38249bd0800000000000000
+      internalID: -2624428433062896687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_108
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 781
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad879e7bf5a61200800000000000000
+      internalID: 150490137142726057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_109
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 781
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f41a6c85e4094ad0800000000000000
+      internalID: -2717635516191599367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_110
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 721
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd112e813c290440800000000000000
+      internalID: 4902498260719050185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_111
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 721
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a61a2f8030f5e120800000000000000
+      internalID: 2442622464269358756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_112
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 721
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7d7088ea1efe650800000000000000
+      internalID: 6264473746418423740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_113
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 721
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7480118fa215b8050800000000000000
+      internalID: 5803821789789358151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_114
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 661
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bad0a34bff8da110800000000000000
+      internalID: 1273832578949896888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_115
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 661
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d8c91c265fa5b60800000000000000
+      internalID: 7735765114466110859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_116
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 661
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704ab5b9e681c6e10800000000000000
+      internalID: 2192153981954532359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_117
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 601
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ac9d7bc1f0f3370800000000000000
+      internalID: 8304372853912488534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_118
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 601
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc2a0e44e83fead0800000000000000
+      internalID: -2670853500794426189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_119
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 601
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7088567409bcff0800000000000000
+      internalID: -14759537445173272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_120
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 541
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a784982da57c4a0800000000000000
+      internalID: -6573185270831089035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_121
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 541
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc79053dcc40cded0800000000000000
+      internalID: -2388028424648091697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_122
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 541
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324299141b47e67b0800000000000000
+      internalID: -5229113812671978461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_123
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 481
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db4c35875cb1ed00800000000000000
+      internalID: 1000287676336458712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_124
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 481
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c13b39f87c70f600800000000000000
+      internalID: 500036417657450949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_125
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 481
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9949965b3b3b4630800000000000000
+      internalID: 3912285827343403420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_126
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 421
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d6cedb63ab03ec0800000000000000
+      internalID: -3589164158736896691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_127
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 421
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f438a85823962d0800000000000000
+      internalID: -3285038904054165641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_128
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 421
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd6223211b55cb0800000000000000
+      internalID: -4875796329849758518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_129
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 361
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00bc4f8f894ee520800000000000000
+      internalID: 2733202904793788426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_130
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 361
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6b2002b6e8adb10800000000000000
+      internalID: 2007073174696670887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_131
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 361
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3449c6208d186d0d0800000000000000
+      internalID: -3398386104050871229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_132
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 301
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d258cdadf7e138a0800000000000000
+      internalID: -6327020924750507312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_133
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 301
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49f58ca8ea48c560800000000000000
+      internalID: 7334194356360182093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_134
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 301
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6be2a15d876f850800000000000000
+      internalID: 6410443976271115958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_135
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 301
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248a7917d65b6d230800000000000000
+      internalID: 3663314828574304322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_136
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 241
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0296f223bf56eba50800000000000000
+      internalID: 6538775838541703456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_137
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 241
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe3d0cb97c5cc0f0800000000000000
+      internalID: -1095398931442090308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_138
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 241
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf328e79d16fe7150800000000000000
+      internalID: 5872401571100763131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_139
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 241
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97918429fed8e990800000000000000
+      internalID: -7356384829669009508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_140
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 181
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60a4bb4fe3783700800000000000000
+      internalID: 520293228565799019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_141
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 181
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b794838abd5e92fe0800000000000000
+      internalID: -1213185893016778373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_142
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 181
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d484e63d9703c59d0800000000000000
+      internalID: -2784297169825413043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_143
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 181
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ff4d5b9e01032c0800000000000000
+      internalID: -4454041435505361125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_144
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 121
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a8918c7ced9e940800000000000000
+      internalID: 5326032983979297404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_145
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 121
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b763165c37d2c830800000000000000
+      internalID: 4090068065747953588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_146
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 121
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3280f94cba52650800000000000000
+      internalID: 6207556522370147233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_147
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 121
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45325e3845c79ba0800000000000000
+      internalID: -6082175857666673331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_148
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 121
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67eb157a952a14ea0800000000000000
+      internalID: -5890248331680956810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_149
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 121
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe03832f7d3108b60800000000000000
+      internalID: 7746213177279918319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_150
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 61
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682155f8b83c744b0800000000000000
+      internalID: -5456177419363478906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_151
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 61
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be2f9997d269e520800000000000000
+      internalID: 2731823327111753393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_152
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 61
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc27f379c53afa40800000000000000
+      internalID: 5402689842334608594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_153
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 61
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e015561599d6a30800000000000000
+      internalID: 4210189801532493452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_154
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 61
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7202df51417e74100800000000000000
+      internalID: 92296390838657063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_155
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 61
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59ae2b0f88db8710800000000000000
+      internalID: 1696687793514654043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_156
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108687d110e1eaf10800000000000000
+      internalID: 2282795051261650945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_157
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f891c89f2c7e936f0800000000000000
+      internalID: -704277042110391921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_158
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4daa4f2298d4f9e0800000000000000
+      internalID: -1588406646184694452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_159
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ff3ee10e0b2d1d0800000000000000
+      internalID: -3327402698035953792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_160
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d558508af7663450800000000000000
+      internalID: 6068151873521079765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ryu_rubio_sheet_v2_anterior_161
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5cdcce38ef9a350800000000000000
+      internalID: 6028629418779198933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ryu_rubio_sheet_v2_anterior_0: -2672111764706759256
+      ryu_rubio_sheet_v2_anterior_1: 4263999591011191057
+      ryu_rubio_sheet_v2_anterior_10: 3025759013716765208
+      ryu_rubio_sheet_v2_anterior_100: 2561224070524025805
+      ryu_rubio_sheet_v2_anterior_101: 8046147989280354347
+      ryu_rubio_sheet_v2_anterior_102: 2107570946276451925
+      ryu_rubio_sheet_v2_anterior_103: 660169073416089080
+      ryu_rubio_sheet_v2_anterior_104: -4284868901790283068
+      ryu_rubio_sheet_v2_anterior_105: 7969117112179638665
+      ryu_rubio_sheet_v2_anterior_106: 4561587010947652385
+      ryu_rubio_sheet_v2_anterior_107: -2624428433062896687
+      ryu_rubio_sheet_v2_anterior_108: 150490137142726057
+      ryu_rubio_sheet_v2_anterior_109: -2717635516191599367
+      ryu_rubio_sheet_v2_anterior_11: 3647528475804512590
+      ryu_rubio_sheet_v2_anterior_110: 4902498260719050185
+      ryu_rubio_sheet_v2_anterior_111: 2442622464269358756
+      ryu_rubio_sheet_v2_anterior_112: 6264473746418423740
+      ryu_rubio_sheet_v2_anterior_113: 5803821789789358151
+      ryu_rubio_sheet_v2_anterior_114: 1273832578949896888
+      ryu_rubio_sheet_v2_anterior_115: 7735765114466110859
+      ryu_rubio_sheet_v2_anterior_116: 2192153981954532359
+      ryu_rubio_sheet_v2_anterior_117: 8304372853912488534
+      ryu_rubio_sheet_v2_anterior_118: -2670853500794426189
+      ryu_rubio_sheet_v2_anterior_119: -14759537445173272
+      ryu_rubio_sheet_v2_anterior_12: -2075173703230027479
+      ryu_rubio_sheet_v2_anterior_120: -6573185270831089035
+      ryu_rubio_sheet_v2_anterior_121: -2388028424648091697
+      ryu_rubio_sheet_v2_anterior_122: -5229113812671978461
+      ryu_rubio_sheet_v2_anterior_123: 1000287676336458712
+      ryu_rubio_sheet_v2_anterior_124: 500036417657450949
+      ryu_rubio_sheet_v2_anterior_125: 3912285827343403420
+      ryu_rubio_sheet_v2_anterior_126: -3589164158736896691
+      ryu_rubio_sheet_v2_anterior_127: -3285038904054165641
+      ryu_rubio_sheet_v2_anterior_128: -4875796329849758518
+      ryu_rubio_sheet_v2_anterior_129: 2733202904793788426
+      ryu_rubio_sheet_v2_anterior_13: -7179559403970141415
+      ryu_rubio_sheet_v2_anterior_130: 2007073174696670887
+      ryu_rubio_sheet_v2_anterior_131: -3398386104050871229
+      ryu_rubio_sheet_v2_anterior_132: -6327020924750507312
+      ryu_rubio_sheet_v2_anterior_133: 7334194356360182093
+      ryu_rubio_sheet_v2_anterior_134: 6410443976271115958
+      ryu_rubio_sheet_v2_anterior_135: 3663314828574304322
+      ryu_rubio_sheet_v2_anterior_136: 6538775838541703456
+      ryu_rubio_sheet_v2_anterior_137: -1095398931442090308
+      ryu_rubio_sheet_v2_anterior_138: 5872401571100763131
+      ryu_rubio_sheet_v2_anterior_139: -7356384829669009508
+      ryu_rubio_sheet_v2_anterior_14: -2165429031447295117
+      ryu_rubio_sheet_v2_anterior_140: 520293228565799019
+      ryu_rubio_sheet_v2_anterior_141: -1213185893016778373
+      ryu_rubio_sheet_v2_anterior_142: -2784297169825413043
+      ryu_rubio_sheet_v2_anterior_143: -4454041435505361125
+      ryu_rubio_sheet_v2_anterior_144: 5326032983979297404
+      ryu_rubio_sheet_v2_anterior_145: 4090068065747953588
+      ryu_rubio_sheet_v2_anterior_146: 6207556522370147233
+      ryu_rubio_sheet_v2_anterior_147: -6082175857666673331
+      ryu_rubio_sheet_v2_anterior_148: -5890248331680956810
+      ryu_rubio_sheet_v2_anterior_149: 7746213177279918319
+      ryu_rubio_sheet_v2_anterior_15: 856984388650389916
+      ryu_rubio_sheet_v2_anterior_150: -5456177419363478906
+      ryu_rubio_sheet_v2_anterior_151: 2731823327111753393
+      ryu_rubio_sheet_v2_anterior_152: 5402689842334608594
+      ryu_rubio_sheet_v2_anterior_153: 4210189801532493452
+      ryu_rubio_sheet_v2_anterior_154: 92296390838657063
+      ryu_rubio_sheet_v2_anterior_155: 1696687793514654043
+      ryu_rubio_sheet_v2_anterior_156: 2282795051261650945
+      ryu_rubio_sheet_v2_anterior_157: -704277042110391921
+      ryu_rubio_sheet_v2_anterior_158: -1588406646184694452
+      ryu_rubio_sheet_v2_anterior_159: -3327402698035953792
+      ryu_rubio_sheet_v2_anterior_16: -7637979365482463780
+      ryu_rubio_sheet_v2_anterior_160: 6068151873521079765
+      ryu_rubio_sheet_v2_anterior_161: 6028629418779198933
+      ryu_rubio_sheet_v2_anterior_17: -343921835515837119
+      ryu_rubio_sheet_v2_anterior_18: -7747714098174542406
+      ryu_rubio_sheet_v2_anterior_19: -7077128644434637548
+      ryu_rubio_sheet_v2_anterior_2: -1438040188267114139
+      ryu_rubio_sheet_v2_anterior_20: -835288458381948038
+      ryu_rubio_sheet_v2_anterior_21: 2140275603347913281
+      ryu_rubio_sheet_v2_anterior_22: 6514806648332587682
+      ryu_rubio_sheet_v2_anterior_23: -6243697721633797736
+      ryu_rubio_sheet_v2_anterior_24: 4689585595796413577
+      ryu_rubio_sheet_v2_anterior_25: -2835554005590267631
+      ryu_rubio_sheet_v2_anterior_26: 1149926374285861197
+      ryu_rubio_sheet_v2_anterior_27: -6243039163607283133
+      ryu_rubio_sheet_v2_anterior_28: -4027266784496689299
+      ryu_rubio_sheet_v2_anterior_29: -6350624290390447686
+      ryu_rubio_sheet_v2_anterior_3: -3697337073475637579
+      ryu_rubio_sheet_v2_anterior_30: -261205078198718311
+      ryu_rubio_sheet_v2_anterior_31: 4120055005947978170
+      ryu_rubio_sheet_v2_anterior_32: -7384552928704002348
+      ryu_rubio_sheet_v2_anterior_33: -7233654899808384323
+      ryu_rubio_sheet_v2_anterior_34: -9169561180859444709
+      ryu_rubio_sheet_v2_anterior_35: 2202453812557222483
+      ryu_rubio_sheet_v2_anterior_36: -9208358701247455856
+      ryu_rubio_sheet_v2_anterior_37: -6530701950120604226
+      ryu_rubio_sheet_v2_anterior_38: 8721494136717997311
+      ryu_rubio_sheet_v2_anterior_39: -5341879898949692900
+      ryu_rubio_sheet_v2_anterior_4: -5681933487221996463
+      ryu_rubio_sheet_v2_anterior_40: -3321197486472097390
+      ryu_rubio_sheet_v2_anterior_41: -8260392007099320088
+      ryu_rubio_sheet_v2_anterior_42: 6674735208308472996
+      ryu_rubio_sheet_v2_anterior_43: -1091655273586145387
+      ryu_rubio_sheet_v2_anterior_44: -534899204994930382
+      ryu_rubio_sheet_v2_anterior_45: -717885733030260161
+      ryu_rubio_sheet_v2_anterior_46: -4090932913974079262
+      ryu_rubio_sheet_v2_anterior_47: 8202150276655324715
+      ryu_rubio_sheet_v2_anterior_48: -1976629929676069593
+      ryu_rubio_sheet_v2_anterior_49: -5317317793887158683
+      ryu_rubio_sheet_v2_anterior_5: 118736966318830070
+      ryu_rubio_sheet_v2_anterior_50: 4994292245520569645
+      ryu_rubio_sheet_v2_anterior_51: -5467198173939849013
+      ryu_rubio_sheet_v2_anterior_52: 6420765822985538210
+      ryu_rubio_sheet_v2_anterior_53: -3045806487164242355
+      ryu_rubio_sheet_v2_anterior_54: -7353956145475710440
+      ryu_rubio_sheet_v2_anterior_55: 5855636952386607658
+      ryu_rubio_sheet_v2_anterior_56: 7964356796017297594
+      ryu_rubio_sheet_v2_anterior_57: -1074315299794106323
+      ryu_rubio_sheet_v2_anterior_58: 6025345850583317466
+      ryu_rubio_sheet_v2_anterior_59: -1231176537523926233
+      ryu_rubio_sheet_v2_anterior_6: -6234769204698953599
+      ryu_rubio_sheet_v2_anterior_60: -475317188836764075
+      ryu_rubio_sheet_v2_anterior_61: -3987324621348680045
+      ryu_rubio_sheet_v2_anterior_62: -8817879320783578816
+      ryu_rubio_sheet_v2_anterior_63: -1396269799819283475
+      ryu_rubio_sheet_v2_anterior_64: 4245747527077081659
+      ryu_rubio_sheet_v2_anterior_65: 2245722544365777964
+      ryu_rubio_sheet_v2_anterior_66: -3426953249305652486
+      ryu_rubio_sheet_v2_anterior_67: 2720943967132696883
+      ryu_rubio_sheet_v2_anterior_68: -5237630623370741997
+      ryu_rubio_sheet_v2_anterior_69: -8896806553661435296
+      ryu_rubio_sheet_v2_anterior_7: -5460325331263151861
+      ryu_rubio_sheet_v2_anterior_70: -3774159534722785061
+      ryu_rubio_sheet_v2_anterior_71: 6465315025881057482
+      ryu_rubio_sheet_v2_anterior_72: -7717558423192397641
+      ryu_rubio_sheet_v2_anterior_73: 3659990049794526804
+      ryu_rubio_sheet_v2_anterior_74: 6311172259661249771
+      ryu_rubio_sheet_v2_anterior_75: -6757509092540976522
+      ryu_rubio_sheet_v2_anterior_76: 6612881114884638655
+      ryu_rubio_sheet_v2_anterior_77: 1193850300321667678
+      ryu_rubio_sheet_v2_anterior_78: 82636473815334173
+      ryu_rubio_sheet_v2_anterior_79: -9188330870837239132
+      ryu_rubio_sheet_v2_anterior_8: -8023633777736589908
+      ryu_rubio_sheet_v2_anterior_80: 730018170592002622
+      ryu_rubio_sheet_v2_anterior_81: 5455240135376424922
+      ryu_rubio_sheet_v2_anterior_82: 1678993024360862183
+      ryu_rubio_sheet_v2_anterior_83: -8539301594955360253
+      ryu_rubio_sheet_v2_anterior_84: -1297011709811310875
+      ryu_rubio_sheet_v2_anterior_85: 5069999694229295110
+      ryu_rubio_sheet_v2_anterior_86: -2196767164861286700
+      ryu_rubio_sheet_v2_anterior_87: -700039344071787011
+      ryu_rubio_sheet_v2_anterior_88: 437369161152817080
+      ryu_rubio_sheet_v2_anterior_89: 4303953123350903848
+      ryu_rubio_sheet_v2_anterior_9: 5755253079425792381
+      ryu_rubio_sheet_v2_anterior_90: 5162067867824003852
+      ryu_rubio_sheet_v2_anterior_91: -5261982670362393366
+      ryu_rubio_sheet_v2_anterior_92: -2026195276661804429
+      ryu_rubio_sheet_v2_anterior_93: -2563299715419342088
+      ryu_rubio_sheet_v2_anterior_94: -5850920466222920837
+      ryu_rubio_sheet_v2_anterior_95: 1120260149980171717
+      ryu_rubio_sheet_v2_anterior_96: 3047256500551912621
+      ryu_rubio_sheet_v2_anterior_97: -7617052904901063128
+      ryu_rubio_sheet_v2_anterior_98: -3384557321904727571
+      ryu_rubio_sheet_v2_anterior_99: -3339903653129319032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

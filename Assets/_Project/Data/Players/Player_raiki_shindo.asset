@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_raiki_shindo
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: raiki_shindo
+  displayName: Raiki Shindō
+  number: 7
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: 522288ddad844a3c80b7ab9b681243e6, type: 3}
+  animator: {fileID: 0}
+  bio: "Escolta japonés serio, reservado y disciplinado; leal y protector con sus compañeros. Primer amigo de Ryu. Origen: Japón. Elemento Volt."
+  position: 1
+  heightCm: 176
+  element: 3
+  rarity: 2
+  personality: 5
+  potential: 75
+  level: 1
+  xp: 0
+  stats:
+    attack: 76
+    control: 74
+    defense: 82
+    speed: 92
+    physical: 68
+    stamina: 84
+    courage: 88
+    luck: 60
+  growth:
+    attack: 1.1
+    control: 1.0
+    defense: 1.4
+    speed: 1.6
+    physical: 0.8
+    stamina: 1.2
+    courage: 1.3
+    luck: 0.3
+  legacyBaseStats:
+    hp: 0
+    sp: 0
+    speed: 0
+    strength: 0
+    dribble: 0
+    pass: 0
+    shoot: 0
+    defense: 0
+    steal: 0
+    block: 0
+    jump: 0
+    stamina: 0
+  legacyGrowth:
+    hp: 0
+    sp: 0
+    speed: 0
+    strength: 0
+    dribble: 0
+    pass: 0
+    shoot: 0
+    defense: 0
+    steal: 0
+    block: 0
+    jump: 0
+    stamina: 0
+  learnset: []
+  recruitMethod: 0
+  recruitParam: 

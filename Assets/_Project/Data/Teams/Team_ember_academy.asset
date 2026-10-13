@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa9857287d3a154481631f417809f68, type: 3}
+  m_Name: Team_ember_academy
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.TeamData
+  id: ember_academy
+  displayName: Ember Academy
+  shortName: EMB
+  logo: {fileID: 0}
+  primaryColor: {r: 0.86, g: 0.22, b: 0.12, a: 1}
+  secondaryColor: {r: 1, g: 0.75, b: 0.2, a: 1}
+  description: Corren, tiran y celebran. El equipo del Fuego.
+  style: 4
+  defaultFormation: 0
+  defaultStrategy: 1
+  roster:
+  - {fileID: 11400000, guid: 91fd88db33a65464caae160dc718045b, type: 2}
+  - {fileID: 11400000, guid: 8c38911d1eb479f47807883410a84421, type: 2}
+  - {fileID: 11400000, guid: a0ca0760001acf541a124f32c6d32b40, type: 2}
+  - {fileID: 11400000, guid: f4bbcf88388225f4190684a48d5bff10, type: 2}
+  - {fileID: 11400000, guid: 7e0769c34ba1bcb4ab95968d807f533b, type: 2}

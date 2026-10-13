@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ball
+  - Hoop
+  - NPC
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Court
+  - Players
+  - Ball
+  - Hoop
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 332801759
+    locked: 0
+  - name: Court
+    uniqueID: 2811686815
+    locked: 0
+  - name: Shadows
+    uniqueID: 1205848513
+    locked: 0
+  - name: Characters
+    uniqueID: 751597203
+    locked: 0
+  - name: Ball
+    uniqueID: 405905523
+    locked: 0
+  - name: Effects
+    uniqueID: 3978276017
+    locked: 0
+  - name: UI
+    uniqueID: 3204161549
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

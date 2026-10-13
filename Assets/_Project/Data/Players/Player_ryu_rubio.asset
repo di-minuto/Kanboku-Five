@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_ryu_rubio
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: ryu_rubio
+  displayName: Ryu Rubio
+  number: 10
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: 1c33af46daedb7e419cac3f059e507f4, type: 3}
+  animator: {fileID: 0}
+  bio: "Base espa\xF1ol (n\xBA 10) reci\xE9n llegado a Jap\xF3n. Protagonista de Kanboku Five. Origen: Espa\xF1a. Elemento Eclipse."
+  position: 0
+  heightCm: 178
+  element: 6
+  rarity: 2
+  personality: 2
+  potential: 70
+  level: 1
+  xp: 0
+  stats:
+    attack: 68
+    control: 82
+    defense: 55
+    speed: 78
+    physical: 52
+    stamina: 70
+    courage: 72
+    luck: 55
+  growth:
+    attack: 1
+    control: 1.6
+    defense: 0.9
+    speed: 1.4
+    physical: 0.8
+    stamina: 1
+    courage: 1.2
+    luck: 0.3
+  legacyBaseStats:
+    hp: 0
+    sp: 0
+    speed: 0
+    strength: 0
+    dribble: 0
+    pass: 0
+    shoot: 0
+    defense: 0
+    steal: 0
+    block: 0
+    jump: 0
+    stamina: 0
+  legacyGrowth:
+    hp: 0
+    sp: 0
+    speed: 0
+    strength: 0
+    dribble: 0
+    pass: 0
+    shoot: 0
+    defense: 0
+    steal: 0
+    block: 0
+    jump: 0
+    stamina: 0
+  learnset:
+  - technique: {fileID: 11400000, guid: 59737adbf0ae87a4aa78522c8cca858b, type: 2}
+    level: 1
+  - technique: {fileID: 11400000, guid: be7fa5b95e9bef349aa7f217e87f4038, type: 2}
+    level: 5
+  - technique: {fileID: 11400000, guid: 827efd0952ba6c04baaf4d9c2606a776, type: 2}
+    level: 8
+  recruitMethod: 0
+  recruitParam: 

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_rin_okabe
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: rin_okabe
+  displayName: Rin Okabe
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: "Perd\xED mi mu\xF1equera de la suerte por el este de la ciudad... sin ella no juego."
+  position: 0
+  heightCm: 173
+  element: 2
+  rarity: 2
+  personality: 3
+  potential: 70
+  baseStats:
+    hp: 90
+    sp: 50
+    speed: 74
+    strength: 57
+    dribble: 78
+    pass: 72
+    shoot: 60
+    defense: 58
+    steal: 66
+    block: 29
+    jump: 60
+    stamina: 68
+  growthPerLevel:
+    hp: 4
+    sp: 3
+    speed: 1.5
+    strength: 0.8
+    dribble: 1.6
+    pass: 1.6
+    shoot: 1
+    defense: 0.8
+    steal: 1.2
+    block: 0.4
+    jump: 0.8
+    stamina: 1
+  learnset:
+  - technique: {fileID: 11400000, guid: 7743dc120ad0f8e46afd7f94a36ab665, type: 2}
+    level: 2
+  - technique: {fileID: 11400000, guid: 4305208b2e1b61e47afe8dde7a9f4ee7, type: 2}
+    level: 4
+  recruitMethod: 2
+  recruitParam: found_wristband

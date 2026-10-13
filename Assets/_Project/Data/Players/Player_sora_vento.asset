@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_sora_vento
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: sora_vento
+  displayName: Sora Vento
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 2
+  heightCm: 192
+  element: 5
+  rarity: 1
+  personality: 0
+  potential: 60
+  baseStats:
+    hp: 96
+    sp: 40
+    speed: 68
+    strength: 70
+    dribble: 65
+    pass: 58
+    shoot: 62
+    defense: 64
+    steal: 56
+    block: 52
+    jump: 58
+    stamina: 72
+  growthPerLevel:
+    hp: 5
+    sp: 2
+    speed: 1
+    strength: 1.1
+    dribble: 1
+    pass: 1
+    shoot: 1.2
+    defense: 1.1
+    steal: 0.9
+    block: 0.8
+    jump: 1.1
+    stamina: 1.1
+  learnset: []
+  recruitMethod: 0
+  recruitParam: 

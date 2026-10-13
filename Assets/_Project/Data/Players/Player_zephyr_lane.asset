@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_zephyr_lane
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: zephyr_lane
+  displayName: Zephyr Lane
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 1
+  heightCm: 185
+  element: 3
+  rarity: 2
+  personality: 1
+  potential: 70
+  baseStats:
+    hp: 89.31024
+    sp: 45
+    speed: 73.1
+    strength: 55.739998
+    dribble: 72.92
+    pass: 58.8
+    shoot: 73.22
+    defense: 55.559998
+    steal: 61.68
+    block: 38.079998
+    jump: 60.859997
+    stamina: 68.1
+  growthPerLevel:
+    hp: 4
+    sp: 3
+    speed: 1.3
+    strength: 0.8
+    dribble: 1.2
+    pass: 1
+    shoot: 1.6
+    defense: 0.8
+    steal: 1
+    block: 0.5
+    jump: 1
+    stamina: 1
+  learnset:
+  - technique: {fileID: 11400000, guid: a21913372c38aa34f8ee6e7a2abc48ac, type: 2}
+    level: 2
+  recruitMethod: 0
+  recruitParam: 

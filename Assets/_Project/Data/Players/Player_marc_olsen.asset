@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c22ee21f2cd4b04b8ea4495bbc743bd, type: 3}
+  m_Name: Player_marc_olsen
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.PlayerData
+  id: marc_olsen
+  displayName: Marc Olsen
+  portrait: {fileID: 0}
+  matchSprite: {fileID: 0}
+  bio: 
+  position: 1
+  heightCm: 186
+  element: 2
+  rarity: 0
+  personality: 0
+  potential: 50
+  baseStats:
+    hp: 92
+    sp: 38
+    speed: 62
+    strength: 66
+    dribble: 55
+    pass: 55
+    shoot: 60
+    defense: 78
+    steal: 66
+    block: 42
+    jump: 58
+    stamina: 76
+  growthPerLevel:
+    hp: 4
+    sp: 3
+    speed: 1.3
+    strength: 0.8
+    dribble: 1.2
+    pass: 1
+    shoot: 1.6
+    defense: 0.8
+    steal: 1
+    block: 0.5
+    jump: 1
+    stamina: 1
+  learnset: []
+  recruitMethod: 0
+  recruitParam: 

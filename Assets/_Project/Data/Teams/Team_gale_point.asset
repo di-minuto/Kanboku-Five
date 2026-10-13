@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa9857287d3a154481631f417809f68, type: 3}
+  m_Name: Team_gale_point
+  m_EditorClassIdentifier: Assembly-CSharp::HoopQuest.Data.TeamData
+  id: gale_point
+  displayName: Gale Point
+  shortName: GAL
+  logo: {fileID: 0}
+  primaryColor: {r: 0.35, g: 0.75, b: 0.55, a: 1}
+  secondaryColor: {r: 0.95, g: 0.98, b: 0.9, a: 1}
+  description: Velocidad pura y triples. El equipo del Viento.
+  style: 2
+  defaultFormation: 3
+  defaultStrategy: 3
+  roster:
+  - {fileID: 11400000, guid: 61cb41877679ac5409c53ba65c3c9391, type: 2}
+  - {fileID: 11400000, guid: ae82f2db060a8da40a9afae445d69b9a, type: 2}
+  - {fileID: 11400000, guid: 081f6cc6f39168343b03e153da570f94, type: 2}
+  - {fileID: 11400000, guid: a928c066669e4494497eb755d6affa18, type: 2}
+  - {fileID: 11400000, guid: 7c01749b03608f84ea9fb37d13b70c22, type: 2}
